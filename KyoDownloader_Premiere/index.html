@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>KyoDownloader</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Estilos do Modal de Idioma */
+        #langModal {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(30, 30, 30, 0.95); display: flex;
+            flex-direction: column; align-items: center; justify-content: center;
+            z-index: 9999;
+        }
+        #langModal h2 { color: #fff; margin-bottom: 20px; }
+        .lang-btn {
+            background: #2d8ceb; color: white; border: none; padding: 10px 20px;
+            margin: 5px; cursor: pointer; border-radius: 4px; font-weight: bold; width: 150px;
+        }
+        .lang-btn:hover { background: #1a6ab5; }
+        .btn-contato {
+            background: transparent; color: #aaa; border: 1px solid #555;
+            padding: 5px 10px; cursor: pointer; border-radius: 4px; width: 100%; margin-top: 15px;
+        }
+        .btn-contato:hover { border-color: #2d8ceb; color: #fff; }
+    </style>
+</head>
+<body>
+    <div id="langModal" style="display: none;">
+        <h2>Select Language / Escolha o Idioma</h2>
+        <button class="lang-btn" id="btnEn">English</button>
+        <button class="lang-btn" id="btnPt">Português</button>
+    </div>
+
+    <label id="lblUrl">URL do Vídeo:</label>
+    <input type="text" id="urlInput" placeholder="Cole o link aqui">
+
+    <label id="lblDest">Pasta de Destino:</label>
+    <div class="row">
+        <input type="text" id="pastaInput" placeholder="Selecione a pasta..." readonly>
+        <button id="btnPasta" title="Escolher Pasta">📁</button>
+    </div>
+
+    <label id="lblFormat">Formato:</label>
+<select id="formatSelect">
+    <option value="video" id="optVid">Vídeo (MP4)</option>
+    <option value="audio" id="optAud">Áudio (MP3)</option>
+</select>
+
+<label id="lblCorte">Corte (Opcional - Deixe vazio para baixar tudo):</label>
+<div style="display: flex; gap: 10px; margin-bottom: 15px;">
+    <input type="text" id="tempoInicio" placeholder="Início (00:00:00)" style="flex: 1; padding: 5px;">
+    <input type="text" id="tempoFim" placeholder="Fim (00:00:00)" style="flex: 1; padding: 5px;">
+</div>
+<button id="btnBaixar">Baixar e Importar</button>
+    
+    <div id="status">Aguardando...</div>
+
+    <div id="progressContainer" style="display: none;">
+        <div id="progressBar"></div>
+    </div>
+
+    <div id="creditos">
+        Codado por <strong>@KyoyaEditor</strong>
+        <button id="btnContato" class="btn-contato">Reportar Bug / Suporte</button>
+    </div>
+
+    <script src="js/CSInterface.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+/* --- CONFIGURAÇÕES GERAIS --- */
+body {
+    background-color: #232323; 
+    color: #cccccc;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 12px;
+    padding: 15px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* --- TEXTOS E LABELS --- */
+label {
+    margin-top: 5px;
+    font-weight: 600;
+    color: #aaaaaa;
+}
+
+/* --- INPUTS DE TEXTO E SELEÇÃO --- */
+input[type="text"], select {
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    color: #ffffff;
+    padding: 8px;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus, select:focus {
+    border-color: #2d8ceb; 
+    outline: none;
+}
+
+/* --- LINHA DA PASTA DE DESTINO --- */
+.row {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.row input {
+    flex-grow: 1; 
+}
+
+/* --- BOTÕES --- */
+button {
+    background-color: #2d8ceb; 
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    width: 100%;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #1a74cc;
+}
+
+/* Botão de escolher pasta */
+#btnPasta {
+    width: auto;
+    margin-top: 0;
+    padding: 8px 12px;
+    background-color: #444444;
+}
+
+#btnPasta:hover {
+    background-color: #555555;
+}
+
+/* --- TEXTO DE STATUS --- */
+#status {
+    text-align: center;
+    margin-top: 10px;
+    font-style: italic;
+    color: #888888;
+}
+
+/* --- BARRA DE PROGRESSO ANIMADA --- */
+#progressContainer {
+    width: 100%;
+    height: 6px;
+    background-color: #1a1a1a;
+    border-radius: 3px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 40%; 
+    height: 100%;
+    background-color: #2d8ceb;
+    border-radius: 3px;
+    animation: loading 1.2s infinite ease-in-out; 
+}
+
+@keyframes loading {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(300%); } 
+}
+
+/* --- SEUS CRÉDITOS --- */
+#creditos {
+    text-align: center;
+    font-size: 11px;
+    color: #666666;
+    margin-top: auto; 
+    padding-top: 25px;
+    letter-spacing: 0.5px;
+}
+
+#creditos strong {
+    color: #aaaaaa;
+}

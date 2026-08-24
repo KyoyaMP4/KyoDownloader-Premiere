@@ -1,0 +1,13 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+*.exe
+KyoDownloader_Premiere/motor/ffmpeg.exe
+KyoDownloader_Premiere/motor/KyoDownloader*.exe
+.DS_Store
+Thumbs.db
